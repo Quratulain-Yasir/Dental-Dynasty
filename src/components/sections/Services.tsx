@@ -3,73 +3,61 @@ import { motion } from "framer-motion";
 
 const services = [
   {
-    icon: "🦷",
     title: "Teeth Whitening",
     description:
       "Brighten your smile with professional whitening treatments that deliver visible results in a single visit.",
   },
   {
-    icon: "😁",
     title: "Braces & Invisible Aligners",
     description:
       "Straighten your teeth comfortably with traditional braces or modern clear aligners — your choice.",
   },
   {
-    icon: "✨",
     title: "Hollywood Smile & Veneers",
     description:
       "Achieve the perfect celebrity smile with custom veneers and smile makeover treatments.",
   },
   {
-    icon: "🔬",
     title: "Root Canal Treatment",
     description:
       "Pain-free RCT procedures using modern equipment so you keep your natural tooth without the discomfort.",
   },
   {
-    icon: "🦴",
     title: "Dental Implants",
     description:
       "Replace missing teeth permanently with natural-looking implants that function just like real teeth.",
   },
   {
-    icon: "👑",
     title: "Zirconia Crown & Bridge",
     description:
       "Restore damaged or missing teeth with premium zirconia crowns and bridges for a natural finish.",
   },
   {
-    icon: "🧹",
     title: "Scaling & Polishing",
     description:
       "Deep clean your teeth professionally — tools sanitized in front of you in a neat, clean environment.",
   },
   {
-    icon: "💎",
     title: "CAD CAM & Smile Makeover",
     description:
       "Advanced digital dentistry for precision restorations and complete smile transformations.",
   },
   {
-    icon: "🩺",
     title: "Surgical Extraction & Cyst Removal",
     description:
       "Safe and precise surgical procedures including wisdom tooth removal and cyst removal surgery.",
   },
-  {
-    icon: "🎨",
+  { 
     title: "Composite & Laser Filling",
     description:
       "Tooth-colored composite fillings and direct composite veneering for a seamless, natural look.",
   },
   {
-    icon: "🦷",
     title: "Denture & Apicoectomy",
     description:
       "Custom-fitted dentures and specialized root-end surgery for complete dental restoration.",
   },
   {
-    icon: "💫",
     title: "Extraction & Crown",
     description:
       "Simple and surgical extractions followed by crown placement for long-term oral health.",
