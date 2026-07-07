@@ -127,12 +127,7 @@ export default function Services() {
               key={i}
               variants={cardVariants}
               className="group bg-white border border-gray-200 rounded-2xl p-6 flex flex-col gap-4 hover:border-[#2E86C1]/50 hover:bg-[#F4F9FF] transition-all duration-300"
-            >
-              {/* ICON BOX */}
-              <div className="w-12 h-12 bg-[#F4F9FF] border border-[#2E86C1]/30 rounded-xl flex items-center justify-center text-2xl group-hover:bg-[#2E86C1]/10 transition-colors duration-300">
-                {service.icon}
-              </div>
-
+            > 
               {/* TITLE */}
               <h3 className="text-[#1A1A2E] font-semibold text-base leading-snug">
                 {service.title}
